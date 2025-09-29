@@ -1,2 +1,0 @@
-# Projecte La FUSTA
-
