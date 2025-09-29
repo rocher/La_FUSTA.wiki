@@ -1,6 +1,4 @@
-# Projecte La FUSTA
-
-## Elements a tenir en compte
+## Llista d'elements a cosiderar
 
 * aixecar envans per crear espais nous
 * condicionament dels espais on s’instal·laran els equips informàtics
