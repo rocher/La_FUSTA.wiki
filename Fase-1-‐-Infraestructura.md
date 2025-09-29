@@ -1,6 +1,6 @@
 # Projecte La FUSTA
 
-## Infraestructura
+## Elements a tenir en compte
 
 * aixecar envans per crear espais nous
 * condicionament dels espais on s’instal·laran els equips informàtics
@@ -12,3 +12,4 @@
 * contractació de potència elèctrica addicional
 * instal·lació de nous endolls
 * seguretat física de les instal·lacions: panys, claus, càmeres, targetes d’identificació
+* instal·lació de nous circuits pel SAI
