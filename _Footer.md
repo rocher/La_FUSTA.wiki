@@ -1,5 +1,3 @@
 ***
-
-_~ § ~  Un projecte de La BROTXA amb VERNÍS per La FUSTA  ~ § ~_
-
+~ § ~  _Un projecte de La BROTXA amb VERNÍS per La FUSTA_  ~ § ~
 ***
