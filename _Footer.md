@@ -1,1 +1,1 @@
-~§~ Un projecte de La BROTXA amb VERNÍS per La FUSTA ~§~
+<div style="color:red"><b>~§~ Un projecte de La BROTXA amb VERNÍS per La FUSTA ~§~</b></div>
