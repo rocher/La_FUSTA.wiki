@@ -25,3 +25,24 @@ Per exemple:
 9. A la fase de muntatge també es realitzen dels acabats necessaris.
 10. Un cop acabat, el moble s’envia i s’instal·la a casa del client.
 Aquest és a grans trets com funcionen. Els processos més detallats inclouen la gestió dels pagaments dels clients, gestió de les reclamacions, manteniment de mobles (encerats i restauracions), gestió del personal, inspeccions de treball, manteniment de les eines (esmolats, engreixats, etc.) i dels vehicles, emmagatzematge de fusta, compra i gestió de materials (taulers de fusta, coles, vernissos, etc.)
+
+# Visió de Futur
+La nova CEO de La FUSTA, la Sra. Alzina Fuster, ha heretat l’empresa familiar i està al capdavant de la seva modernització. El primer que ha fet és:
+* Estudiar l’empresa a fons per tal de conèixer al detall com funcionen tots els processos que s’hi duen a terme.
+* Esbrinar quines mancances hi ha en aquests processos (registre d’activitats executades i de la seva durada → costos!, etc.)
+* Estudiar quines millores es poden introduir.
+* Conèixer els principals punts crítics que frenen el creixement de l’empresa (comunicació, clients, retards, exposició i venda…)
+* Analitzar els punts febles que cal millorar per fer créixer els beneficis (optimització de processos, millora de l’eficiència…)
+
+## Acords
+
+* **La BROTXA aplicarà VERNÍS a La FUSTA.**
+* La implantació del sistema abastarà tots i cada un dels departaments de la FUSTA, els seus processos i els processos compartits entre ells.
+* La implantació del nou sistema inclou
+  - tota la infraestructura necessària de hardware i software
+  - totes les consideracions addicionals que es jutgin necessàries (armaris i racks, aires condicionats, nou personal d’administració del sistema, envans, mobiliari, extintors, gestió de riscos laborals, formació del personal, còpies de seguretat, lloguer de serveis cloud, etc.)
+
+* Hi ha certs punts clau en els quals es vol fer un especial èmfasi:
+  - L’atenció al client: des d’una web àgil i interactiva fins a la gestió del projecte que se li estigui fent (disseny, aprovació del projecte, pagaments, correus electrònics, terminis, data de muntatge a casa del client, etc.)
+  - El tall de fusta: és molt necessari minimitzar la quantitat de retalls de fusta que es generen. Cal dissenyar i implementar un algoritme que ho faci!!
+  - Processos: cal tenir un control acurat dels processos, quina durada tenen, quins treballadors hi participen i amb quantes hores, quins materials s’usen i quina quantitat, la quantitat de material malbaratat per accident o per mal estat, etc. Tot això és necessari per a calcular el cost final del moble de forma precisa i controlar els terminis que es pacten amb els clients.
