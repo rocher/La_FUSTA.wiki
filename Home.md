@@ -19,9 +19,7 @@ El flux de treball típic quan un client contacta La FUSTA és el següent:
 7. El procés de tall de peces pels mobles és un punt crític per La FUSTA: les peces (en color fusta) s’han de tallar de taulers que fan 120x240cm de forma que es generi el mínim nombre de retalls possibles (en gris).
 Per exemple:
 
-<center>
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/dc25b8da-1d1f-4885-b3b0-812efae1b469" />
-</center>
+<img width="80%" alt="image" style="text-align:center" src="https://github.com/user-attachments/assets/dc25b8da-1d1f-4885-b3b0-812efae1b469" />
 
 8. Un cop tallades totes les peces, es passa al muntatge del moble.
 9. A la fase de muntatge també es realitzen dels acabats necessaris.
