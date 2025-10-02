@@ -34,7 +34,7 @@ La nova CEO de La FUSTA, la Sra. Alzina Fuster, ha heretat l’empresa familiar 
 * Conèixer els principals punts crítics que frenen el creixement de l’empresa (comunicació, clients, retards, exposició i venda…)
 * Analitzar els punts febles que cal millorar per fer créixer els beneficis (optimització de processos, millora de l’eficiència…)
 
-## Acords
+# Acords
 
 * **La BROTXA aplicarà VERNÍS a La FUSTA.**
 * La implantació del sistema abastarà tots i cada un dels departaments de la FUSTA, els seus processos i els processos compartits entre ells.
