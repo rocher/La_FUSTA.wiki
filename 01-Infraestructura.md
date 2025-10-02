@@ -1,5 +1,3 @@
-# Fase d'Infraestructura
-
 Contempla:
 
 * aixecar envans per crear espais nous
